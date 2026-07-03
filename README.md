@@ -2,7 +2,7 @@
 
 本專案為 Kaggle 競賽 [NLP with Disaster Tweets](https://www.kaggle.com/c/nlp-getting-started) 的實作紀錄。專案目標是透過機器學習與深度學習模型進行二元分類任務，判斷 Twitter 推文是否在描述真實的災難事件。
 
-最終透過 5-Fold 交叉驗證 (Ensemble) 策略，模型在 Public Leaderboard 取得了 **0.84891** 的卓越成績！
+最終透過 5-Fold 交叉驗證 (Ensemble) 策略，模型在 Public Leaderboard 取得了 **0.84891** 的成績！
 
 ## 專案簡介 (Project Overview)
 
