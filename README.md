@@ -8,7 +8,7 @@
 
 本專案記錄了從傳統機器學習 (TF-IDF) 至預訓練語言模型 (Pre-trained Language Models) 的實驗過程。包含特徵工程、硬體資源限制下的超參數調整、梯度異常處理，以及基於錯誤分析 (Error Analysis) 進行的模型特徵最佳化。
 
-## 技術棧 (Tech Stack)
+## 技術堆疊 (Tech Stack)
 
 * **語言:** Python
 * **深度學習框架:** PyTorch
